@@ -164,6 +164,7 @@ class ScreenEncoder private constructor(
                 setInteger(MediaFormat.KEY_BIT_RATE, bitrate)
                 setInteger(MediaFormat.KEY_FRAME_RATE, fps)
                 setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 2)
+                setInteger(MediaFormat.KEY_LATENCY, 1) // follow the practice of scrcpy to further reduce latency
                 if (tuned) {
                     // Keep producing frames on a static screen so keyframe requests are served.
                     setLong(MediaFormat.KEY_REPEAT_PREVIOUS_FRAME_AFTER, 100_000L)
