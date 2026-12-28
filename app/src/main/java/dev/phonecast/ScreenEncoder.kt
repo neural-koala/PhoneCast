@@ -109,7 +109,7 @@ class ScreenEncoder private constructor(
     companion object {
         private const val TAG = "ScreenEncoder"
 
-        /** Creates an encoder for a source of srcW x srcH, scaled down to fit the preset and the hardware. */
+        /** Creates an encoder for a source of srcW x srcH, scaling down only to fit the hardware. */
         fun create(srcW: Int, srcH: Int, preset: Preset): ScreenEncoder {
             val info = pickEncoder()
             val caps = try {
@@ -117,7 +117,7 @@ class ScreenEncoder private constructor(
             } catch (e: Exception) {
                 null
             }
-            var maxLong = preset.maxLongSide
+            var maxLong = max(srcW, srcH)
             var lastError: Exception? = null
             for (attempt in 0 until 5) {
                 var size = fitSize(srcW, srcH, maxLong)

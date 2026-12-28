@@ -33,13 +33,13 @@ object Protocol {
     const val AOA_MODEL = "PhoneCast"
 }
 
-data class Preset(val label: String, val maxLongSide: Int, val fps: Int, val bitrate: Int)
+data class Preset(val label: String, val fps: Int, val bitrate: Int)
 
 object Presets {
     val ALL = listOf(
-        Preset("720p · 30 fps · light on Wi-Fi", 1280, 30, 4_000_000),
-        Preset("1080p · 30 fps · balanced", 1920, 30, 8_000_000),
-        Preset("1080p · 60 fps · smoothest (strong Wi-Fi)", 1920, 60, 12_000_000),
+        Preset("Light · 30 fps · 4 Mbps", 30, 4_000_000),
+        Preset("Balanced · 30 fps · 8 Mbps", 30, 8_000_000),
+        Preset("Smoothest · 60 fps · 12 Mbps", 60, 12_000_000),
     )
     const val DEFAULT = 1
     fun get(index: Int): Preset = ALL.getOrElse(index) { ALL[DEFAULT] }
