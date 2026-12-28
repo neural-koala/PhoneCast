@@ -67,12 +67,12 @@ a USB-C → HDMI cable into the projector's HDMI input mirrors the screen direct
 
 | Preset | Resolution | FPS | Bitrate |
 |---|---|---|---|
-| Light | up to 1280 px long side | 30 | 4 Mbps |
-| Balanced (default) | up to 1920 px | 30 | 8 Mbps |
-| Smoothest | up to 1920 px | 60 | 12 Mbps |
+| Light | Up to the phone's display and encoder maximum | 30 | 4 Mbps |
+| Balanced (default) | Up to the phone's display and encoder maximum | 30 | 8 Mbps |
+| Smoothest | Up to the phone's display and encoder maximum | 60 | 12 Mbps |
 
-If the encoder can't handle a size, the app automatically picks a smaller one. If the projector stutters,
-use *Light*. Cheap projector chips often can't decode 1080p60.
+If the phone's encoder can't handle the display's full size, the app automatically picks the largest size it can encode. If the projector stutters,
+use *Light*. Higher resolutions and frame rates require a stronger network and projector decoder.
 
 ## Known limits
 
